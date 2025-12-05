@@ -1,0 +1,179 @@
+<!-- #region head -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="favicon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="favicon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+    <title>Bose</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./media.css" />
+  </head>
+  <!-- #endregion  -->
+  <body id="home">
+    <header class="header">
+      <div class="header__top">
+        <img src="imeges/logo.svg" alt="Bose logo" />
+        <a href="#modal">
+          <img src="imeges/icons/Icon-Burger-menu.svg" alt="Icon-Burger-menu" />
+        </a>
+      </div>
+      <div class="header__bottom">
+        <img src="imeges/Sound waves.svg" alt="Sound waves" />
+        <h1 class="header__title">The world shades.<br />Your music shines.</h1>
+      </div>
+    </header>
+
+    <div class="modal" id="modal">
+      <header class="modal__header">
+        <img src="imeges/logo.svg" alt="Bose logo" />
+        <a href="#home" class="squre__btn modal__btn"></a>
+      </header>
+      <nav class="modal__navigation">
+        <ul class="modal__list">
+          <li class="modal__list-item">
+            <a href="#home" class="modal__list-link">Home</a>
+          </li>
+          <li class="modal__list-item">
+            <a href="#recommended" class="modal__list-link">recommended</a>
+          </li>
+          <li class="modal__list-item">
+            <a href="#categories" class="modal__list-link">Categories</a>
+          </li>
+          <li class="modal__list-item">
+            <a href="#advantages" class="modal__list-link">How to buy</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <main class="main">
+      <section id="recommended" class="recommended">
+        <h2 class="section__title recommended__title">Recommended</h2>
+        <div class="recommended__products">
+          <article class="product">
+            <img
+              src="./imeges/recommended/recom_col1.png"
+              alt="Bose portable Smart speaker"
+              class="product__photo"
+            />
+            <h3 class="product__title">Bose portable Smart speaker</h3>
+            <p class="product__category">Smart home</p>
+            <p class="product__price">$ 399.00</p>
+          </article>
+          <article class="product">
+            <img
+              src="./imeges/recommended/recom_col2.png"
+              alt="SoundLink Flex Bluetooth speaker"
+              class="product__photo"
+            />
+            <h3 class="product__title">SoundLink Flex Bluetooth speaker</h3>
+            <p class="product__category">Portable bluetooth</p>
+            <p class="product__price">$ 149.00</p>
+          </article>
+          <article class="product">
+            <img
+              src="./imeges/recommended/recom_col3.png"
+              alt="SoundLink Color Bluetooth speaker II"
+              class="product__photo"
+            />
+            <h3 class="product__title">SoundLink Color Bluetooth speaker II</h3>
+            <p class="product__category">Portable bluetooth</p>
+            <p class="product__price">$ 129.00</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="categories" class="categories">
+        <h2 class="section__title categories__title">
+          Browse Bose products<br />by category
+        </h2>
+        <article class="category">
+          <div class="category__photos">
+            <img
+              src="imeges/categorys/Headphones-earbuds-wide.png"
+              alt="Earbuds"
+              class="photo-wide"
+            />
+            <img
+              src="imeges/categorys/Headphones-earbuds-square.png"
+              alt="Headphones"
+              class="photo-square"
+            />
+          </div>
+          <h3 class="category__title">Headphones & earbuds</h3>
+        </article>
+        <article class="category">
+          <div class="category__photos">
+            <img
+              src="imeges/categorys/Speakers-wide.png"
+              alt="Speakers-1"
+              class="photo-wide"
+            />
+            <img
+              src="imeges/categorys/Speakers-square.png"
+              alt="Speakers-2"
+              class="photo-square"
+            />
+          </div>
+          <h3 class="category__title">Speakers</h3>
+        </article>
+        <article class="category">
+          <div class="category__photos">
+            <img
+              src="imeges/categorys/Audio-sunglasses-square.png"
+              alt="Blue audio sunglasses"
+              class="photo-square"
+            />
+            <img
+              src="imeges/categorys/Audio-sunglasses=wide.png"
+              alt="Black audio sunglasses"
+              class="photo-wide"
+            />
+          </div>
+          <h3 class="category__title">Audio sunglasses</h3>
+        </article>
+      </section>
+
+      <section id="advantages" class="advantages">
+        <h2 class="section__title advantages__title">
+          Why buy direct<br />from Bose
+        </h2>
+        <div class="advantages__content">
+          <ul class="advantages__list">
+            <li>Free 2-day shipping and returns</li>
+            <li>90-day risk-free trial</li>
+            <li>World class customer service</li>
+            <li>My Bose account management</li>
+          </ul>
+
+          <p class="advantages__description">
+            A great product is more than what’s in the box. It’s a promise of
+            premium performance, world-class support, and everything you expect
+            from a trusted brand. It’s just one of many reasons why you’ll shop
+            with confidence on Bose.com.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"></footer>
+  </body>
+</html>

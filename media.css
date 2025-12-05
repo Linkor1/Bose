@@ -1,0 +1,40 @@
+@media (max-width: 1280px) {
+  .header {
+    padding: 32px 60px;
+  }
+}
+
+@media (max-width: 1023px) {
+  .header__title {
+    font-size: clamp(32px, calc(-15.938px + 6.25vw), 48px);
+  }
+
+  .main {
+    padding: 60px;
+  }
+
+  .section__title {
+    margin-bottom: 32px;
+    font-size: clamp(32px, calc(-15.938px + 6.25vw), 48px);
+  }
+}
+
+@media (max-width: 767px) {
+  .header {
+    padding: 16px 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    height: 50vh;
+  }
+
+  .recommended__products {
+    flex-direction: column;
+  }
+
+  .advantages {
+    flex-direction: column;
+  }
+}

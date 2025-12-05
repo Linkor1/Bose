@@ -1,0 +1,285 @@
+/* #region fonts */
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(./fonts/Inter_18pt-Regular.ttf);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(./fonts/Inter_18pt-Bold.ttf);
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(./fonts/Inter_18pt-ExtraBold.ttf);
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+/* #endregion */
+
+/* #region global */
+* {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #292929;
+}
+
+.main {
+  padding: 120px;
+  background-color: white;
+}
+
+/* #endregion */
+
+/* #region header */
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 64px 120px;
+  background: url(/imeges/Headphones-image.png) center no-repeat;
+  background-size: cover;
+}
+
+.header__top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header__bottom h1 {
+  margin-top: 40px;
+}
+
+.header__title {
+  font-size: 48px;
+  font-style: italic;
+  line-height: 100%;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+/* #endregion */
+
+/* #region modal */
+
+.modal__list-link {
+  color: black;
+  text-decoration: none;
+}
+
+.burger__btn {
+  border: none;
+  background-color: transparent;
+}
+
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  transform: translateX(-100%);
+  transition: transform 0.5s;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  height: 100vh;
+  padding: 64px 120px;
+  background-color: #e8eff9;
+}
+
+.modal:target {
+  transform: translateX(-0%);
+}
+
+.modal__header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.modal__list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  list-style-type: none;
+  padding: 0;
+}
+
+.modal__list-item {
+  font-weight: bold;
+  font-size: 22px;
+  text-transform: uppercase;
+  line-height: 22px;
+  letter-spacing: 2px;
+}
+
+.squre__btn {
+  position: relative;
+  background-color: transparent;
+  border: none;
+  padding: 25px;
+}
+
+.squre__btn::before,
+.squre__btn::after {
+  position: absolute;
+  content: "";
+  top: 50%;
+  left: 30%;
+  width: 22px;
+  height: 2px;
+  background-color: #292929;
+  rotate: -45deg;
+}
+
+.squre__btn::before {
+  rotate: 45deg;
+}
+/* #endregion */
+
+/* #region section-title */
+
+.section__title {
+  margin-top: 0;
+  margin-bottom: 64px;
+  font-size: 48px;
+  line-height: 100%;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: -1.5px;
+}
+
+/* #endregion */
+
+/* #region recommended */
+.recommended {
+  margin-bottom: 120px;
+  font-size: 16px;
+  line-height: 140%;
+}
+
+.recommended__products {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.product {
+  flex-basis: 324px;
+}
+
+.product__photo {
+  width: 100%;
+  margin-bottom: 32px;
+}
+
+.product__title {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 16px;
+  line-height: 140%;
+}
+
+.product__category {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.product__price {
+  margin: 0;
+  font-weight: bold;
+}
+/* #endregion */
+
+/* #region categories */
+
+.categories {
+  max-width: 1020px;
+  margin-inline: auto;
+  margin-bottom: 120px;
+}
+
+/* #endregion */
+
+/* #region category */
+
+.category {
+  margin-bottom: 64px;
+}
+
+.category__photos {
+  display: flex;
+  gap: 3%;
+  margin-bottom: 16px;
+}
+
+.category__title {
+  margin: 0;
+}
+
+.photo-wide {
+  width: 65%;
+}
+
+.photo-square {
+  width: 32%;
+}
+
+/* #endregion */
+
+/* #region advantages */
+
+.advantages {
+  display: flex;
+  gap: 24px;
+  max-width: 1020px;
+  margin-inline: auto;
+}
+
+.advantages__title {
+  flex-basis: 50%;
+  text-align: left;
+}
+
+.advantages__content {
+  flex-basis: 50%;
+}
+
+.advantages__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+/* #endregion */
+
+/* #region footer */
+
+.footer {
+  position: sticky;
+  bottom: 0;
+  z-index: -1;
+  height: 460px;
+  background-image: url(imeges/footer-img.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* #endregion */
